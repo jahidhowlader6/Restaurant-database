@@ -4,21 +4,21 @@ MySQL database project built in DBeaver for a restaurant ordering and payment wo
 
 ## Tables
 
-CUSTOMER customer info (customer_ID, customer_name, phone_number, EMAIL)
-PAYMENT_METHOD - payment types like card and cash (PAYMENT_METHOD_ID, METHOD_NAME)
-Menu Item - menu items, categories, prices (DECIMAL (8,2)), and descriptions (Menu_item_ID, item_name, CHATEGORY, UNIT_PRICE, DESCRIPTION)
-ORDERS -orders linked to a customer (ORDER_ID, CUSTOMER_ID, ORDER_DATE, order_TIME, ORDER_TYPE )
-order_ITEM — links ORDERS and Menu Item for multi-item orders ( ORDER_ITEM_ID, ORDER_ID, menu_item_id, MENU_ITEM_PRICE)
-PAYMENT – payment records linked to orders and payment methods (PAYMENT_ID, ORDER_ID,
-PAYMENT_METHOD_ID, PAYMENT_DATE, TOTAL_AMOUNT_PAID, PAYMENT_STATUS)
+-CUSTOMER customer info (customer_ID, customer_name, phone_number, EMAIL)
+-PAYMENT_METHOD - payment types like card and cash (PAYMENT_METHOD_ID, METHOD_NAME)
+-Menu Item - menu items, categories, prices (DECIMAL (8,2)), and descriptions (Menu_item_ID, item_name, CHATEGORY, UNIT_PRICE, DESCRIPTION)
+-ORDERS -orders linked to a customer (ORDER_ID, CUSTOMER_ID, ORDER_DATE, order_TIME, ORDER_TYPE )
+-order_ITEM — links ORDERS and Menu Item for multi-item orders ( ORDER_ITEM_ID, ORDER_ID, menu_item_id, MENU_ITEM_PRICE)
+-PAYMENT – payment records linked to orders and payment methods (PAYMENT_ID, ORDER_ID,
+-PAYMENT_METHOD_ID, PAYMENT_DATE, TOTAL_AMOUNT_PAID, PAYMENT_STATUS)
 
 ## Files
 
-Restaurant Database.sql — creates the database and all 6 tables with primary/foreign keys, NOT NULL, and DECIMAL (8,2)
+-Restaurant Database.sql — creates the database and all 6 tables with primary/foreign keys, NOT NULL, and DECIMAL (8,2)
 • Script-2 payments
 • Script-3
-INSERT statements for sample customers, payment methods, menu items, orders, order items, and
-SELECT checks, multi-table JOIN, GROUP BY (COUNT and SUM), UPDATE, and DELETE queries resturant_database - ER diagram of the schema
+-INSERT statements for sample customers, payment methods, menu items, orders, order items, and
+-SELECT checks, multi-table JOIN, GROUP BY (COUNT and SUM), UPDATE, and DELETE queries resturant_database - ER diagram of the schema
 
 ## Running It
 1. Connect to MySQL in DBeaver.
